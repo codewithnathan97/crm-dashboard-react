@@ -75,7 +75,7 @@ const App: React.FC = () => {
               customers={customers}
               onAddCustomer={() => setShowAddCustomer(true)}
               onEditCustomer={(customer) => setEditingCustomer(customer)}
-              onDeleteCustomer={(customer) => setCustomerToDelete(customer)}
+              onDeleteCustomer={(customerId) => setCustomerToDelete(customers.find(c => c.id === customerId) || null)}
               onViewCustomer={(customer) => setSelectedCustomer(customer)}
               loading={loading}
             />
